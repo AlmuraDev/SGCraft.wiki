@@ -15,4 +15,4 @@
 - [Server Administration](Server-Administration)
 
 **Releases**
-- [2.0.0 Release Notes](2.0.0---Release-Notes)
+- [2.3.0 Release Notes](2.3.0---Release-Notes)
